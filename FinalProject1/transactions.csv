@@ -1,0 +1,7 @@
+Evan,Transfer to John,300.00,9700.00
+John,Transfer from Evan,300.00,350.00
+2026-12-12 17:31,Evan,Deposit,123.00,
+2026-12-12 17:42,Evan,Withdraw,2000.00,
+2026-12-12 17:42,Evan,Withdraw,7823.00,
+2026-12-12 20:16,Alice,Transfer Out,300.00,To Bob
+2026-12-12 20:16,Bob,Transfer In,300.00,From Alice
